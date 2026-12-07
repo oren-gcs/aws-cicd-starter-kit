@@ -14,7 +14,10 @@ Validated statically (terraform validate, actionlint, shellcheck, app tests, ima
 
 Not for CDK, Pulumi or EKS. No database, cache, CDN or WAF.
 
-## Get the kit
-Link added when the store page is live.
+## What is in this repo (free part)
+Terraform remote-state bootstrap, sample app with tests, architecture, security notes, cost estimate.
+
+## Full kit (paid)
+Modules, dev/prod environments, four workflows, scripts, setup and troubleshooting docs. Store link will be added when live.
 
 License: MIT (kit contents).
